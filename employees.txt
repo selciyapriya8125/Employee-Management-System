@@ -1,0 +1,4 @@
+101,giri,21,hr,45000.0
+102,selciya,21,it,38000.0
+104,anushya,33,proffessor,35000.0
+105,ila,22,ds,35000.0
